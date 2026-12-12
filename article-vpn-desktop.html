@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="UTF-8"><title>VPN на компьютере: как поставить и подключить (Windows и Mac)</title>
+<meta name="description" content="Пошаговая инструкция: установка Happ на Windows и macOS и подключение подписки VPN-Shop на компьютере.">
+<link rel="alternate" hreflang="ru" href="https://shield.datapath.cc/article-vpn-desktop.html">
+<link rel="alternate" hreflang="en" href="https://shield.datapath.cc/en/article-vpn-desktop.html">
+<link rel="alternate" hreflang="x-default" href="https://shield.datapath.cc/article-vpn-desktop.html">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;background:#0b0f1a;color:#e8eef8;line-height:1.65;min-height:100vh}
+header{position:sticky;top:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:12px 28px;background:rgba(11,15,26,.92);backdrop-filter:blur(12px);border-bottom:1px solid rgba(120,180,255,.1)}
+.logo{display:flex;align-items:center;gap:12px}
+.logo-icon{width:38px;height:38px;border-radius:9px;background-size:cover;background-position:center;background-image:url("assets/logo.jpg");box-shadow:0 0 0 1px rgba(120,200,255,.2);flex-shrink:0}
+.logo-text{display:flex;flex-direction:column}
+.logo-title{font-weight:700;font-size:15px;letter-spacing:.05em;color:#fff}
+.logo-slogan{font-size:11px;color:#8eb4d8;font-weight:500}
+nav{display:flex;gap:22px}
+nav a{color:#9db0c9;text-decoration:none;font-size:14px;font-weight:500}
+nav a:hover{color:#fff}
+footer{text-align:center;padding:28px 16px;color:#5a6a82;font-size:13px;border-top:1px solid rgba(120,180,255,.07);margin-top:48px}
+@media(max-width:640px){header{padding:10px 14px;flex-wrap:wrap;gap:8px}.logo-slogan{font-size:10px}nav{width:100%;justify-content:center;gap:16px}}
+
+.article-wrap{max-width:680px;margin:0 auto;padding:36px 20px 60px}
+.back{display:inline-block;margin-bottom:28px;color:#7a8fa8;text-decoration:none;font-size:14px}
+.back:hover{color:#c0d4ee}
+.article-wrap h1{font-size:28px;font-weight:700;line-height:1.3;margin-bottom:10px;color:#fff;letter-spacing:-.02em}
+.meta{color:#6a7d96;font-size:14px;margin-bottom:36px}
+.article-wrap h2{font-size:20px;font-weight:600;margin:40px 0 16px;color:#d0e4ff}
+.article-wrap h3{font-size:17px;font-weight:600;margin:28px 0 12px;color:#b8d4f0}
+.article-wrap p{margin-bottom:16px;font-size:17px;color:#c8d4e6}
+.article-wrap ul,.article-wrap ol{margin:0 0 20px 22px;font-size:17px;color:#c8d4e6}
+.article-wrap li{margin-bottom:10px}
+.article-wrap a{color:#5ba3ff;text-decoration:none}
+.article-wrap a:hover{text-decoration:underline}
+.article-wrap strong{color:#eef4ff;font-weight:600}
+.figure{margin:28px 0;text-align:center}
+.figure img{display:block;max-width:100%;height:auto;margin:0 auto;border-radius:8px}
+.figure .cap{margin-top:10px;font-size:13px;color:#6a7d96;font-style:italic}
+</style><!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+   (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+   m[i].l=1*new Date();
+   for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+   k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+   (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+
+   ym(111872984, "init", {
+        clickmap:true,
+        trackLinks:true,
+        accurateTrackBounce:true,
+        webvisor:true
+   });
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/111872984" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter --><link rel="canonical" href="https://shield.datapath.cc/article-vpn-desktop.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="VPN-Shop">
+<meta property="og:title" content="VPN на компьютере: как поставить и подключить (Windows и Mac)">
+<meta property="og:description" content="Пошаговая инструкция: установка Happ на Windows и macOS и подключение подписки VPN-Shop на компьютере.">
+<meta property="og:url" content="https://shield.datapath.cc/article-vpn-desktop.html">
+<meta property="og:image" content="https://shield.datapath.cc/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ru_RU">
+<meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Нужна отдельная подписка для компьютера?","acceptedAnswer":{"@type":"Answer","text":"Нет. Одна подписка работает на всех устройствах в пределах оплаченного количества."}},{"@type":"Question","name":"Happ платный?","acceptedAnswer":{"@type":"Answer","text":"Само приложение бесплатное, платишь только за подписку сервису."}},{"@type":"Question","name":"Сколько устройств можно подключить?","acceptedAnswer":{"@type":"Answer","text":"От одного до пяти, зависит от того, что оплачено. Телефон, компьютер и планшет считаются отдельно."}},{"@type":"Question","name":"Почему через VPN идут не все программы?","acceptedAnswer":{"@type":"Answer","text":"Скорее всего не включён режим TUN. Без него через туннель идёт только браузер, остальные программы ходят напрямую. Режим включается в настройках приложения. Либо включён режим «прокси по приложениям» в клиентском приложении."}},{"@type":"Question","name":"Можно подключить телефон и компьютер по одной ссылке?","acceptedAnswer":{"@type":"Answer","text":"Да, если подписка оплачена на два устройства или больше."}}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"VPN на компьютере: как поставить и подключить (Windows и Mac)","description":"Пошаговая инструкция: установка Happ на Windows и macOS и подключение подписки VPN-Shop на компьютере.","image":["https://shield.datapath.cc/og.jpg"],"inLanguage":"ru","datePublished":"2026-12-12","dateModified":"2026-12-12","author":{"@type":"Organization","name":"VPN-Shop","url":"https://shield.datapath.cc/","logo":{"@type":"ImageObject","url":"https://shield.datapath.cc/og.jpg","width":1200,"height":630}},"publisher":{"@type":"Organization","name":"VPN-Shop","url":"https://shield.datapath.cc/","logo":{"@type":"ImageObject","url":"https://shield.datapath.cc/og.jpg","width":1200,"height":630}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://shield.datapath.cc/article-vpn-desktop.html"}}
+</script>
+</head><body>
+<header>
+<div class="logo"><div class="logo-icon"></div><div class="logo-text"><div class="logo-title">VPN-SHOP</div><div class="logo-slogan">Простые решения в сложные времена</div></div></div>
+<nav><a href="index.html">Главная</a><a href="articles.html">Статьи</a><a href="contacts.html">Контакты</a><a href="en/article-vpn-desktop.html" style="color:#5ba3ff">EN</a></nav>
+</header>
+<main><article class="article-wrap">
+<a href="articles.html" class="back">← Все статьи</a>
+<h1>VPN на компьютере: как поставить и подключить (Windows и Mac)</h1>
+<div class="meta">12 декабря 2026 · @netgate</div>
+<p>Телефон подключён, а на компьютере VPN ещё нет. Вторая подписка для этого не нужна: одна подписка работает на всех твоих устройствах в пределах оплаченного количества. Ниже по шагам, как поставить приложение на Windows и на Mac и подключить его к своей подписке.</p>
+<h2 id="chto-nuzhno">Что понадобится</h2>
+<p>Действующая подписка или бесплатный тест на день, компьютер с Windows 10, Windows 11 или macOS и минут десять времени. Отдельно платить за приложение не нужно: приложение Happ и аналоги (INCY, FIClashX и др) бесплатные, деньги ты платишь только за подписку.</p>
+<p>Если компьютер рабочий и на нём стоят корпоративные программы, сначала уточни у администратора, можно ли ставить сторонние приложения. Иногда проще подключить VPN на личном ноутбуке.</p>
+<h2 id="shag-1">Шаг 1. Возьми подписку или тест</h2>
+<p>Если подписки ещё нет, открой <a href="https://t.me/rmnp_bot" target="_blank" rel="noopener">бота</a> или <a href="https://cab.datapath.cc" target="_blank" rel="noopener">веб-кабинет</a>. Тест на день бесплатный и доступен только новым пользователям. Если подписка уже оплачена, покупать что-то для компьютера не надо: она просто работает, пока не превышено количество устройств.</p>
+<h2 id="shag-2">Шаг 2. Установи приложение</h2>
+<p>Подключение идёт через приложение Happ. Оно бесплатное, есть для Windows и macOS, и в нём же добавляется твоя подписка. В боте путь такой: «Подключиться» → выбрать Windows → Happ → скачать установщик.</p>
+<div class="figure"><img src="assets/pic5.png" alt="рис. 1" loading="lazy"><div class="cap">рис. 1. После покупки выбери «Подключиться»</div></div>
+<div class="figure"><img src="assets/pic6.png" alt="рис. 2" loading="lazy"><div class="cap">рис. 2. В открывшемся окне выбери Windows и Happ</div></div>
+<div class="figure"><img src="assets/pic7.png" alt="рис. 3" loading="lazy"><div class="cap">рис. 3. Скачай установщик для Windows</div></div>
+<p>Аналогичные действия и для других приложений.</p>
+<h3>Windows</h3>
+<p>Запусти скачанный файл setup-Happ.x64.exe и пройди шаги установщика. Windows может показать синее окно SmartScreen про неизвестного издателя. Это обычное предупреждение для новых версий программы: нажми «Подробнее», затем «Выполнить». Ставь только тот файл, который скачал по ссылке из бота или с официального сайта приложения.</p>
+<p>Если компьютер на процессоре ARM, например на Snapdragon, нужен файл setup-Happ.arm64.exe. Понять, какой у тебя процессор, можно в «Параметрах» → «Система» → «О системе», строка «Тип системы».</p>
+<p><strong>❗ Запускать приложение только от имени администратора.</strong></p>
+<h3>Mac</h3>
+<p>Для Mac приложение берётся с официального сайта happ.su: файл Happ.macOS.universal.dmg подходит и для Intel, и для Apple Silicon. Открой dmg и перетащи Happ в папку «Программы».</p>
+<p>При первом запуске macOS может не дать открыть приложение, потому что оно скачано не из App Store. Зайди в «Системные настройки» → «Конфиденциальность и безопасность», найди внизу кнопку «Всё равно открыть» и подтверди. Кнопка доступна около часа после попытки запуска, если время прошло, просто открой приложение ещё раз.</p>
+<p>Чтобы через VPN шли все программы, а не только браузер, Happ включает режим TUN. Для этого он ставит свою фоновую службу и один раз просит пароль администратора. Это нормально и нужно только один раз.</p>
+<p><strong>❗</strong> Приложения Happ и INCY недоступны в App Store в некоторых странах. Чтобы установить, нужно сменить регион. Подробно тут: <a href="https://shield.datapath.cc/article-ios-happ.html" target="_blank" rel="noopener">https://shield.datapath.cc/article-ios-happ.html</a></p>
+<h2 id="shag-3">Шаг 3. Добавь подписку в приложение</h2>
+<p>Скопируй ссылку в боте: «Подключиться» → «Скопировать ссылку». В Happ нажми «+» и выбери добавление из буфера обмена, в некоторых версиях это пункт «Добавление подписки». Через пару секунд в приложении появится список серверов.</p>
+<p>Если ссылка не вставляется, проверь, что она скопировалась целиком. Она длинная, и в мессенджерах иногда обрезается переносом строки. Надёжнее копировать кнопкой в боте, а не выделять текст пальцем.</p>
+<h2 id="shag-4">Шаг 4. Выбери сервер и подключись</h2>
+<p>В списке выбери сервер и нажми центральную кнопку подключения. Обычно берут ближайший по расположению: меньше задержка, быстрее отклик в играх и звонках. Если один сервер тормозит, попробуй соседний, это нормальная практика и ничего не ломает.</p>
+<p>Понять, что всё работает, просто: индикатор в приложении стал активным, а сайты открываются. Проверить свой адрес можно на любом сайте, который его показывает.</p>
+<h2 id="ne-rabotaet">Если не подключается</h2>
+<p>Проверь по порядку:</p>
+<ul>
+<li>Ссылка скопирована полностью. Самая частая причина: не хватает начала или конца строки.</li>
+<li>Подписка оплачена на нужное количество устройств. Если она на одно, а телефон уже подключён, компьютер не подключится, пока не отключишь телефон или не увеличишь количество.</li>
+<li>Антивирус или файрвол не блокирует приложение. Попробуй временно отключить защиту сети и подключиться снова.</li>
+<li>Дата и время на компьютере верные. При сильно сбитых часах соединение не устанавливается.</li>
+<li>Приложение обновлено. Старые версии иногда перестают работать после обновлений на сервере.</li>
+</ul>
+<p>Если ничего не помогло, напиши в поддержку <a href="https://t.me/vnshop_support_bot" target="_blank" rel="noopener">@vnshop_support_bot</a> и укажи систему (Windows или Mac), версию приложения и что именно происходит: не добавляется подписка, не видно серверов или подключение срывается.</p>
+<h2 id="skolko-ustroystv">Сколько устройств нужно</h2>
+<p>Количество устройств выбирается при покупке: от одного до пяти. Телефон, ноутбук и планшет считаются отдельно, каждое занимает своё место. Если планируешь пользоваться с компьютера и телефона, бери минимум два.</p>
+<p>Посмотреть, сколько устройств оплачено и сколько занято, можно в боте в разделе подписки и в веб-кабинете. Там же количество увеличивается, если понадобилось больше. Как добавить второе устройство по той же ссылке, подробно разобрано в <a href="article-multi-device.html">отдельной статье</a>.</p>
+<h2 id="bezopasnost">Пара слов о безопасности</h2>
+<p>Ссылка на подписку это фактически ключ к твоему подключению. Не пересылай её в общие чаты и не публикуй: тот, у кого она есть, займёт одно из твоих устройств. Если ссылка всё-таки утекла, напиши в поддержку, её поменяют.</p>
+<p>И ещё: бесплатные VPN из случайных сайтов лучше не ставить. Они зарабатывают на твоих данных, а не на подписке.</p>
+<h2 id="faq">Частые вопросы</h2>
+<h3>Нужна отдельная подписка для компьютера?</h3>
+<p>Нет. Одна подписка работает на всех твоих устройствах в пределах оплаченного количества, отдельно для Windows или Mac ничего покупать не нужно.</p>
+<h3>Happ платный?</h3>
+<p>Само приложение бесплатное. Платишь только за подписку сервису, а Happ это инструмент, в который подписка добавляется.</p>
+<h3>Сколько устройств можно подключить?</h3>
+<p>От одного до пяти, зависит от того, что оплачено. Телефон, компьютер и планшет считаются по отдельности.</p>
+<h3>Почему через VPN идут не все программы?</h3>
+<p>Скорее всего не включён режим TUN. Без него через туннель идёт только браузер, остальные программы ходят напрямую. Режим включается в настройках приложения. Либо включён режим «прокси по приложениям» в клиентском приложении.</p>
+<h3>Можно подключить и телефон, и компьютер по одной ссылке?</h3>
+<p>Да, если подписка оплачена на два устройства или больше. Ссылка одна и та же, открывается на каждом устройстве отдельно.</p>
+<h2 id="chitat-takzhe">Читайте также</h2>
+<p><a href="article-vpn-shop.html">Как подключить подписку и оплатить</a>, <a href="article-multi-device.html">как добавить подписку на второе устройство</a> и <a href="article-ios-happ.html">установка приложения на iPhone</a>.</p>
+</article></main>
+<footer>© 2026 VPN-Shop · Технологии, безопасность, честные решения</footer>
+</body></html>

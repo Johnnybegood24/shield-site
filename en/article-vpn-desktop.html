@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><title>VPN on a computer: how to install and connect (Windows and Mac)</title>
+<meta name="description" content="Step-by-step guide: installing Happ on Windows and macOS and connecting a VPN-Shop subscription on a computer.">
+<link rel="alternate" hreflang="ru" href="https://shield.datapath.cc/article-vpn-desktop.html">
+<link rel="alternate" hreflang="en" href="https://shield.datapath.cc/en/article-vpn-desktop.html">
+<link rel="alternate" hreflang="x-default" href="https://shield.datapath.cc/article-vpn-desktop.html">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;background:#0b0f1a;color:#e8eef8;line-height:1.65;min-height:100vh}
+header{position:sticky;top:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:12px 28px;background:rgba(11,15,26,.92);backdrop-filter:blur(12px);border-bottom:1px solid rgba(120,180,255,.1)}
+.logo{display:flex;align-items:center;gap:12px}
+.logo-icon{width:38px;height:38px;border-radius:9px;background-size:cover;background-position:center;background-image:url("../assets/logo.jpg");box-shadow:0 0 0 1px rgba(120,200,255,.2);flex-shrink:0}
+.logo-text{display:flex;flex-direction:column}
+.logo-title{font-weight:700;font-size:15px;letter-spacing:.05em;color:#fff}
+.logo-slogan{font-size:11px;color:#8eb4d8;font-weight:500}
+nav{display:flex;gap:22px}
+nav a{color:#9db0c9;text-decoration:none;font-size:14px;font-weight:500}
+nav a:hover{color:#fff}
+footer{text-align:center;padding:28px 16px;color:#5a6a82;font-size:13px;border-top:1px solid rgba(120,180,255,.07);margin-top:48px}
+@media(max-width:640px){header{padding:10px 14px;flex-wrap:wrap;gap:8px}.logo-slogan{font-size:10px}nav{width:100%;justify-content:center;gap:16px}}
+
+.article-wrap{max-width:680px;margin:0 auto;padding:36px 20px 60px}
+.back{display:inline-block;margin-bottom:28px;color:#7a8fa8;text-decoration:none;font-size:14px}
+.back:hover{color:#c0d4ee}
+.article-wrap h1{font-size:28px;font-weight:700;line-height:1.3;margin-bottom:10px;color:#fff;letter-spacing:-.02em}
+.meta{color:#6a7d96;font-size:14px;margin-bottom:36px}
+.article-wrap h2{font-size:20px;font-weight:600;margin:40px 0 16px;color:#d0e4ff}
+.article-wrap h3{font-size:17px;font-weight:600;margin:28px 0 12px;color:#b8d4f0}
+.article-wrap p{margin-bottom:16px;font-size:17px;color:#c8d4e6}
+.article-wrap ul,.article-wrap ol{margin:0 0 20px 22px;font-size:17px;color:#c8d4e6}
+.article-wrap li{margin-bottom:10px}
+.article-wrap a{color:#5ba3ff;text-decoration:none}
+.article-wrap a:hover{text-decoration:underline}
+.article-wrap strong{color:#eef4ff;font-weight:600}
+.figure{margin:28px 0;text-align:center}
+.figure img{display:block;max-width:100%;height:auto;margin:0 auto;border-radius:8px}
+.figure .cap{margin-top:10px;font-size:13px;color:#6a7d96;font-style:italic}
+</style><!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+   (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+   m[i].l=1*new Date();
+   for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+   k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+   (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+
+   ym(111872984, "init", {
+        clickmap:true,
+        trackLinks:true,
+        accurateTrackBounce:true,
+        webvisor:true
+   });
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/111872984" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter --><link rel="canonical" href="https://shield.datapath.cc/en/article-vpn-desktop.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="VPN-Shop">
+<meta property="og:title" content="VPN on a computer: how to install and connect (Windows and Mac)">
+<meta property="og:description" content="Step-by-step guide: installing Happ on Windows and macOS and connecting a VPN-Shop subscription on a computer.">
+<meta property="og:url" content="https://shield.datapath.cc/en/article-vpn-desktop.html">
+<meta property="og:image" content="https://shield.datapath.cc/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Do I need a separate subscription for the computer?","acceptedAnswer":{"@type":"Answer","text":"No. One subscription works on all your devices within the number you paid for."}},{"@type":"Question","name":"Is Happ paid?","acceptedAnswer":{"@type":"Answer","text":"The app itself is free; you pay only for the subscription."}},{"@type":"Question","name":"How many devices can I connect?","acceptedAnswer":{"@type":"Answer","text":"From one to five, depending on what you paid for. A phone, a computer and a tablet count separately."}},{"@type":"Question","name":"Why do only some programs go through the VPN?","acceptedAnswer":{"@type":"Answer","text":"Most likely TUN mode is off. Without it only the browser uses the tunnel and the other programs connect directly. The mode is switched on in the app settings. Or per-app proxy mode is enabled in the client app."}},{"@type":"Question","name":"Can I connect a phone and a computer with one link?","acceptedAnswer":{"@type":"Answer","text":"Yes, if the subscription covers two devices or more."}}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"VPN on a computer: how to install and connect (Windows and Mac)","description":"Step-by-step guide: installing Happ on Windows and macOS and connecting a VPN-Shop subscription on a computer.","image":["https://shield.datapath.cc/og.jpg"],"inLanguage":"en","datePublished":"2026-12-12","dateModified":"2026-12-12","author":{"@type":"Organization","name":"VPN-Shop","url":"https://shield.datapath.cc/","logo":{"@type":"ImageObject","url":"https://shield.datapath.cc/og.jpg","width":1200,"height":630}},"publisher":{"@type":"Organization","name":"VPN-Shop","url":"https://shield.datapath.cc/","logo":{"@type":"ImageObject","url":"https://shield.datapath.cc/og.jpg","width":1200,"height":630}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://shield.datapath.cc/en/article-vpn-desktop.html"}}
+</script>
+</head><body>
+<header>
+<div class="logo"><div class="logo-icon"></div><div class="logo-text"><div class="logo-title">VPN-SHOP</div><div class="logo-slogan">Simple solutions in difficult times</div></div></div>
+<nav><a href="index.html">Home</a><a href="articles.html">Articles</a><a href="contacts.html">Contacts</a><a href="../article-vpn-desktop.html" style="color:#5ba3ff">RU</a></nav>
+</header>
+<main><article class="article-wrap">
+<a href="articles.html" class="back">← All articles</a>
+<h1>VPN on a computer: how to install and connect (Windows and Mac)</h1>
+<div class="meta">December 12, 2026 · @netgate</div>
+<p>Your phone is connected, but the computer still is not. You do not need a second subscription for that: one subscription works on all your devices within the number you paid for. Below, step by step, how to install the app on Windows and on a Mac and connect it to your subscription.</p>
+<h2 id="chto-nuzhno">What you will need</h2>
+<p>An active subscription or the free one-day trial, a computer with Windows 10, Windows 11 or macOS, and about ten minutes. You do not pay for the app itself: Happ and its alternatives (INCY, FIClashX and others) are free; you pay only for the subscription.</p>
+<p>If it is a work computer with corporate software on it, check with your administrator first whether third-party apps are allowed. Sometimes it is easier to connect a personal laptop instead.</p>
+<h2 id="shag-1">Step 1. Get a subscription or the trial</h2>
+<p>If you do not have a subscription yet, open the <a href="https://t.me/rmnp_bot" target="_blank" rel="noopener">bot</a> or the <a href="https://cab.datapath.cc" target="_blank" rel="noopener">web cabinet</a>. The one-day trial is free and available to new users only. If your subscription is already paid for, there is nothing extra to buy for the computer: it simply works until the device limit is reached.</p>
+<h2 id="shag-2">Step 2. Install the app</h2>
+<p>Connecting goes through the Happ app. It is free, available for Windows and macOS, and your subscription is added inside it. In the bot the path is: "Connect" → choose Windows → Happ → download the installer.</p>
+<div class="figure"><img src="assets/pic5.png" alt="fig. 1" loading="lazy"><div class="cap">fig. 1. After the purchase, tap "Connect"</div></div>
+<div class="figure"><img src="assets/pic6.png" alt="fig. 2" loading="lazy"><div class="cap">fig. 2. In the window that opens, choose Windows and Happ</div></div>
+<div class="figure"><img src="assets/pic7.png" alt="fig. 3" loading="lazy"><div class="cap">fig. 3. Download the Windows installer</div></div>
+<p>The same steps apply to other apps.</p>
+<h3>Windows</h3>
+<p>Run the downloaded setup-Happ.x64.exe and follow the installer. Windows may show a blue SmartScreen window about an unknown publisher. That is a normal warning for a new version of a program: click "More info", then "Run anyway". Only install the file you downloaded from the link in the bot or from the app's official site.</p>
+<p>If your computer runs an ARM processor, such as Snapdragon, you need setup-Happ.arm64.exe instead. To see which processor you have, open Settings → System → About and look at the system type line.</p>
+<p><strong>❗ Always run the app as administrator.</strong></p>
+<h3>Mac</h3>
+<p>For a Mac, get the app from the official site happ.su: the file Happ.macOS.universal.dmg fits both Intel and Apple Silicon. Open the dmg and drag Happ into Applications.</p>
+<p>On the first launch macOS may refuse to open an app that did not come from the App Store. Open System Settings → Privacy &amp; Security, find the "Open Anyway" button at the bottom and confirm. The button stays available for about an hour after the attempt; if the time has passed, just open the app again.</p>
+<p>To send every program through the VPN and not only the browser, Happ uses TUN mode. For that it installs a background service and asks for your administrator password once. That is normal and happens only once.</p>
+<p><strong>❗</strong> Happ and INCY are not available in the App Store in some countries. To install them you have to change the region. Details: <a href="https://shield.datapath.cc/en/article-ios-happ.html" target="_blank" rel="noopener">https://shield.datapath.cc/en/article-ios-happ.html</a></p>
+<h2 id="shag-3">Step 3. Add the subscription to the app</h2>
+<p>Copy the link in the bot: "Connect" → "Copy link". In Happ press "+" and choose adding from the clipboard; in some versions the item is called "Add subscription". In a couple of seconds the list of servers appears.</p>
+<p>If the link will not paste, check that it was copied in full. It is long, and messengers sometimes cut it at a line break. Copying with the button in the bot is safer than selecting the text by hand.</p>
+<h2 id="shag-4">Step 4. Choose a server and connect</h2>
+<p>Pick a server from the list and press the connect button in the middle. Usually the closest one is the best: lower latency, quicker response in games and calls. If one server is slow, try the next one; that is normal practice and breaks nothing.</p>
+<p>It is easy to see that it works: the indicator in the app becomes active and websites open. You can check your address on any site that shows it.</p>
+<h2 id="ne-rabotaet">If it will not connect</h2>
+<p>Check in this order:</p>
+<ul>
+<li>The link was copied completely. The most common cause is a missing beginning or end of the string.</li>
+<li>The subscription covers enough devices. If it is for one device and the phone is already connected, the computer will not connect until you disconnect the phone or raise the limit.</li>
+<li>An antivirus or firewall is not blocking the app. Try turning network protection off for a moment and connecting again.</li>
+<li>The date and time on the computer are correct. With a badly wrong clock the connection does not come up.</li>
+<li>The app is up to date. Old versions sometimes stop working after a server-side update.</li>
+</ul>
+<p>If none of that helps, message support at <a href="https://t.me/vnshop_support_bot" target="_blank" rel="noopener">@vnshop_support_bot</a> and say which system you use (Windows or Mac), the app version and what exactly happens: the subscription will not add, no servers appear, or the connection drops.</p>
+<h2 id="skolko-ustroystv">How many devices you need</h2>
+<p>The number of devices is chosen at purchase: from one to five. A phone, a laptop and a tablet count separately, each takes its own slot. If you plan to use both a computer and a phone, take at least two.</p>
+<p>You can see how many devices are paid for and how many are taken in the bot in the subscription section and in the web cabinet. The same place lets you raise the number if you need more. How to add a second device with the same link is covered in <a href="article-multi-device.html">a separate article</a>.</p>
+<h2 id="bezopasnost">A word on safety</h2>
+<p>The subscription link is effectively the key to your connection. Do not send it to group chats or post it: whoever has it takes one of your devices. If the link does leak, message support and they will replace it.</p>
+<p>And one more thing: do not install free VPNs from random sites. They make money on your data, not on a subscription.</p>
+<h2 id="faq">Frequently asked questions</h2>
+<h3>Do I need a separate subscription for the computer?</h3>
+<p>No. One subscription works on all your devices within the number you paid for; nothing extra is bought for Windows or Mac.</p>
+<h3>Is Happ paid?</h3>
+<p>The app itself is free. You pay only for the subscription, and Happ is the tool the subscription is added to.</p>
+<h3>How many devices can I connect?</h3>
+<p>From one to five, depending on what you paid for. A phone, a computer and a tablet count separately.</p>
+<h3>Why do only some programs go through the VPN?</h3>
+<p>Most likely TUN mode is off. Without it only the browser uses the tunnel, and the other programs connect directly. The mode is switched on in the app settings. Or per-app proxy mode is enabled in the client app.</p>
+<h3>Can I connect a phone and a computer with one link?</h3>
+<p>Yes, if the subscription covers two devices or more. It is the same link, opened separately on each device.</p>
+<h2 id="chitat-takzhe">Read next</h2>
+<p><a href="article-vpn-shop.html">How to connect a subscription and pay</a>, <a href="article-multi-device.html">adding a subscription to a second device</a> and <a href="article-ios-happ.html">installing the app on an iPhone</a>.</p>
+</article></main>
+<footer>© 2026 VPN-Shop · Technology, security, honest solutions</footer>
+</body></html>
