@@ -35,6 +35,32 @@ main{max-width:1080px;margin:0 auto;padding:0 20px}
 .feat p{color:#8a9bb5;font-size:14px}
 @media(max-width:860px){.hero{grid-template-columns:1fr;text-align:center}.hero-img{max-width:400px;margin:0 auto}.features{grid-template-columns:1fr}}
 .cta-row{display:flex;flex-wrap:wrap;gap:10px}.cta-alt{background:transparent;border:1px solid rgba(120,180,255,.4);box-shadow:none}.cta-alt:hover{background:rgba(59,130,246,.12)}@media(max-width:860px){.cta-row{justify-content:center}}
+
+.pricing{padding:10px 0 44px}
+.pricing h2{font-size:24px;color:#fff;text-align:center;margin-bottom:8px}
+.pricing-sub{color:#8a9bb5;font-size:14px;text-align:center;margin-bottom:20px}
+.tbl-wrap{overflow-x:auto;border:1px solid rgba(120,180,255,.12);border-radius:12px;background:rgba(18,26,42,.6)}
+.pricing table{width:100%;border-collapse:collapse;font-size:14px;min-width:620px}
+.pricing th,.pricing td{padding:12px 8px;text-align:center;border-bottom:1px solid rgba(120,180,255,.08)}
+.pricing thead th{color:#9db0c9;font-weight:600;font-size:13px;background:rgba(60,130,230,.10);white-space:nowrap}
+.pricing tbody th{color:#c8d8f0;font-weight:600;font-size:16px;width:88px}
+.pricing tbody tr:last-child th,.pricing tbody tr:last-child td{border-bottom:none}
+.pricing tbody tr:hover{background:rgba(60,130,230,.06)}
+.pricing .pr{display:block;color:#fff;font-weight:700;white-space:nowrap}
+.pricing .alt{display:block;color:#b9c9de;font-size:12px;margin-top:4px;white-space:nowrap}
+.pricing-note{color:#6b7d95;font-size:12px;text-align:center;margin-top:10px}
+.cta-center{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:16px}
+@media(max-width:640px){.pricing h2{font-size:20px}.pricing-sub{font-size:13px}}
+
+@media(max-width:640px){
+.pricing table{min-width:0;font-size:11px}
+.pricing th,.pricing td{padding:8px 3px}
+.pricing thead th{font-size:10px;letter-spacing:0}
+.pricing tbody th{font-size:13px;width:40px}
+.pricing .pr{font-size:11px}
+.pricing .alt{font-size:10px;margin-top:3px}
+.tbl-wrap{overflow-x:visible}
+}
 </style><!-- Yandex.Metrika counter -->
 <script type="text/javascript">
    (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
@@ -86,6 +112,25 @@ main{max-width:1080px;margin:0 auto;padding:0 20px}
 <div class="feat"><div class="i">⚡</div><h3>Connect in 2 clicks</h3><p>No manual setup required. Everything works right after connecting.</p></div>
 <div class="feat"><div class="i">🔒</div><h3>Simple and clear to use</h3><p>Through a convenient Telegram bot. No complex apps or extra steps.</p></div>
 </section>
+<section class="pricing" id="prices">
+<h2>Plans</h2>
+<p class="pricing-sub">Pick a period and the number of devices. Pay with Telegram Stars, card or crypto — in the bot or in the web cabinet.</p>
+<div class="tbl-wrap">
+<table>
+<thead><tr><th>Devices</th><th>1 month</th><th>2 months</th><th>6 months</th><th>12 months</th></tr></thead>
+<tbody>
+<tr><th scope="row">1</th><td><span class="pr">215 ⭐</span><span class="alt">2,0 $ · 150 ₽</span></td><td><span class="pr">400 ⭐</span><span class="alt">3,9 $ · 280 ₽</span></td><td><span class="pr">1 075 ⭐</span><span class="alt">10,0 $ · 750 ₽</span></td><td><span class="pr">1 695 ⭐</span><span class="alt">16,5 $ · 1 200 ₽</span></td></tr>
+<tr><th scope="row">2</th><td><span class="pr">430 ⭐</span><span class="alt">4,0 $ · 300 ₽</span></td><td><span class="pr">800 ⭐</span><span class="alt">7,8 $ · 560 ₽</span></td><td><span class="pr">2 150 ⭐</span><span class="alt">20,0 $ · 1 500 ₽</span></td><td><span class="pr">3 390 ⭐</span><span class="alt">33,0 $ · 2 400 ₽</span></td></tr>
+<tr><th scope="row">3</th><td><span class="pr">550 ⭐</span><span class="alt">5,3 $ · 385 ₽</span></td><td><span class="pr">1 020 ⭐</span><span class="alt">10,0 $ · 715 ₽</span></td><td><span class="pr">2 740 ⭐</span><span class="alt">26,7 $ · 1 915 ₽</span></td><td><span class="pr">4 380 ⭐</span><span class="alt">42,8 $ · 3 060 ₽</span></td></tr>
+<tr><th scope="row">4</th><td><span class="pr">685 ⭐</span><span class="alt">6,7 $ · 480 ₽</span></td><td><span class="pr">1 275 ⭐</span><span class="alt">12,5 $ · 895 ₽</span></td><td><span class="pr">3 415 ⭐</span><span class="alt">33,0 $ · 2 400 ₽</span></td><td><span class="pr">5 455 ⭐</span><span class="alt">53,7 $ · 3 840 ₽</span></td></tr>
+<tr><th scope="row">5</th><td><span class="pr">855 ⭐</span><span class="alt">8,4 $ · 600 ₽</span></td><td><span class="pr">1 600 ⭐</span><span class="alt">15,6 $ · 1 120 ₽</span></td><td><span class="pr">4 275 ⭐</span><span class="alt">41,9 $ · 3 000 ₽</span></td><td><span class="pr">6 830 ⭐</span><span class="alt">66,0 $ · 4 800 ₽</span></td></tr>
+</tbody>
+</table>
+</div>
+<p class="pricing-note">Price for the whole period, not per month.</p>
+<div class="cta-center"><a href="https://t.me/rmnp_bot?start=buy" class="cta" target="_blank" rel="noopener">Choose a plan in Telegram</a><a href="https://cab.datapath.cc" class="cta cta-alt" target="_blank" rel="noopener">Pay in the web cabinet</a></div>
+</section>
+
 </main>
 <footer>© 2026 VPN-Shop · Technology, security, honest solutions</footer>
 </body></html>
