@@ -85,4 +85,46 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://shield.datapath.cc/article-ios-happ.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shield.datapath.cc/en/article-ios-happ.html"/>
   </url>
+  <url>
+    <loc>https://shield.datapath.cc/article-russian-sites.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://shield.datapath.cc/article-russian-sites.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shield.datapath.cc/en/article-russian-sites.html"/>
+  </url>
+  <url>
+    <loc>https://shield.datapath.cc/en/article-russian-sites.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://shield.datapath.cc/article-russian-sites.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shield.datapath.cc/en/article-russian-sites.html"/>
+  </url>
+  <url>
+    <loc>https://shield.datapath.cc/article-vpn-desktop.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://shield.datapath.cc/article-vpn-desktop.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shield.datapath.cc/en/article-vpn-desktop.html"/>
+  </url>
+  <url>
+    <loc>https://shield.datapath.cc/en/article-vpn-desktop.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://shield.datapath.cc/article-vpn-desktop.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shield.datapath.cc/en/article-vpn-desktop.html"/>
+  </url>
+  <url>
+    <loc>https://shield.datapath.cc/article-vpn-choice.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://shield.datapath.cc/article-vpn-choice.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shield.datapath.cc/en/article-vpn-choice.html"/>
+  </url>
+  <url>
+    <loc>https://shield.datapath.cc/en/article-vpn-choice.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://shield.datapath.cc/article-vpn-choice.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shield.datapath.cc/en/article-vpn-choice.html"/>
+  </url>
 </urlset>
