@@ -3,129 +3,165 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://shield.datapath.cc/</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="ru" href="https://shield.datapath.cc/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://shield.datapath.cc/en/index.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shield.datapath.cc/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shield.datapath.cc/"/>
   </url>
   <url>
-    <loc>https://shield.datapath.cc/en/index.html</loc>
+    <loc>https://shield.datapath.cc/en/</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="ru" href="https://shield.datapath.cc/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://shield.datapath.cc/en/index.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shield.datapath.cc/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shield.datapath.cc/"/>
   </url>
   <url>
     <loc>https://shield.datapath.cc/articles.html</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ru" href="https://shield.datapath.cc/articles.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shield.datapath.cc/en/articles.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shield.datapath.cc/articles.html"/>
   </url>
   <url>
     <loc>https://shield.datapath.cc/en/articles.html</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ru" href="https://shield.datapath.cc/articles.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shield.datapath.cc/en/articles.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shield.datapath.cc/articles.html"/>
   </url>
   <url>
     <loc>https://shield.datapath.cc/article-vpn-shop.html</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ru" href="https://shield.datapath.cc/article-vpn-shop.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shield.datapath.cc/en/article-vpn-shop.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shield.datapath.cc/article-vpn-shop.html"/>
   </url>
   <url>
     <loc>https://shield.datapath.cc/en/article-vpn-shop.html</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ru" href="https://shield.datapath.cc/article-vpn-shop.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shield.datapath.cc/en/article-vpn-shop.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shield.datapath.cc/article-vpn-shop.html"/>
   </url>
   <url>
     <loc>https://shield.datapath.cc/article-multi-device.html</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="ru" href="https://shield.datapath.cc/article-multi-device.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shield.datapath.cc/en/article-multi-device.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shield.datapath.cc/article-multi-device.html"/>
   </url>
   <url>
     <loc>https://shield.datapath.cc/en/article-multi-device.html</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="ru" href="https://shield.datapath.cc/article-multi-device.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shield.datapath.cc/en/article-multi-device.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shield.datapath.cc/article-multi-device.html"/>
   </url>
   <url>
     <loc>https://shield.datapath.cc/contacts.html</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="ru" href="https://shield.datapath.cc/contacts.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shield.datapath.cc/en/contacts.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shield.datapath.cc/contacts.html"/>
   </url>
   <url>
     <loc>https://shield.datapath.cc/en/contacts.html</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="ru" href="https://shield.datapath.cc/contacts.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shield.datapath.cc/en/contacts.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shield.datapath.cc/contacts.html"/>
   </url>
   <url>
     <loc>https://shield.datapath.cc/article-ios-happ.html</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="ru" href="https://shield.datapath.cc/article-ios-happ.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shield.datapath.cc/en/article-ios-happ.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shield.datapath.cc/article-ios-happ.html"/>
   </url>
   <url>
     <loc>https://shield.datapath.cc/en/article-ios-happ.html</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="ru" href="https://shield.datapath.cc/article-ios-happ.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shield.datapath.cc/en/article-ios-happ.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shield.datapath.cc/article-ios-happ.html"/>
   </url>
   <url>
     <loc>https://shield.datapath.cc/article-russian-sites.html</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ru" href="https://shield.datapath.cc/article-russian-sites.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shield.datapath.cc/en/article-russian-sites.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shield.datapath.cc/article-russian-sites.html"/>
   </url>
   <url>
     <loc>https://shield.datapath.cc/en/article-russian-sites.html</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ru" href="https://shield.datapath.cc/article-russian-sites.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shield.datapath.cc/en/article-russian-sites.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shield.datapath.cc/article-russian-sites.html"/>
   </url>
   <url>
     <loc>https://shield.datapath.cc/article-vpn-desktop.html</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="ru" href="https://shield.datapath.cc/article-vpn-desktop.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shield.datapath.cc/en/article-vpn-desktop.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shield.datapath.cc/article-vpn-desktop.html"/>
   </url>
   <url>
     <loc>https://shield.datapath.cc/en/article-vpn-desktop.html</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="ru" href="https://shield.datapath.cc/article-vpn-desktop.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shield.datapath.cc/en/article-vpn-desktop.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shield.datapath.cc/article-vpn-desktop.html"/>
   </url>
   <url>
     <loc>https://shield.datapath.cc/article-vpn-choice.html</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="ru" href="https://shield.datapath.cc/article-vpn-choice.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shield.datapath.cc/en/article-vpn-choice.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shield.datapath.cc/article-vpn-choice.html"/>
   </url>
   <url>
     <loc>https://shield.datapath.cc/en/article-vpn-choice.html</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="ru" href="https://shield.datapath.cc/article-vpn-choice.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shield.datapath.cc/en/article-vpn-choice.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shield.datapath.cc/article-vpn-choice.html"/>
   </url>
   <url>
     <loc>https://shield.datapath.cc/article-mobile-vpn.html</loc>
@@ -134,6 +170,7 @@
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="ru" href="https://shield.datapath.cc/article-mobile-vpn.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shield.datapath.cc/en/article-mobile-vpn.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shield.datapath.cc/article-mobile-vpn.html"/>
   </url>
   <url>
     <loc>https://shield.datapath.cc/en/article-mobile-vpn.html</loc>
@@ -142,5 +179,6 @@
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="ru" href="https://shield.datapath.cc/article-mobile-vpn.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shield.datapath.cc/en/article-mobile-vpn.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shield.datapath.cc/article-mobile-vpn.html"/>
   </url>
 </urlset>
