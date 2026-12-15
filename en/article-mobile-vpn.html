@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><title>Why a VPN does not work on mobile data</title>
+<meta name="description" content="Why a VPN does not work on mobile data: how to tell carrier restrictions from a subscription problem, three checks under a minute, and what to do if nothing helps.">
+<link rel="alternate" hreflang="ru" href="https://shield.datapath.cc/article-mobile-vpn.html">
+<link rel="alternate" hreflang="en" href="https://shield.datapath.cc/en/article-mobile-vpn.html">
+<link rel="alternate" hreflang="x-default" href="https://shield.datapath.cc/article-mobile-vpn.html">
+<link rel="canonical" href="https://shield.datapath.cc/en/article-mobile-vpn.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="VPN-Shop">
+<meta property="og:title" content="Why a VPN does not work on mobile data">
+<meta property="og:description" content="Why a VPN does not work on mobile data: how to tell carrier restrictions from a subscription problem, three checks under a minute, and what to do if nothing helps.">
+<meta property="og:url" content="https://shield.datapath.cc/en/article-mobile-vpn.html">
+<meta property="og:image" content="https://shield.datapath.cc/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ru_RU">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Why a VPN does not work on mobile data">
+<meta name="twitter:description" content="Why a VPN does not work on mobile data: how to tell carrier restrictions from a subscription problem, three checks under a minute, and what to do if nothing helps.">
+<meta name="twitter:image" content="https://shield.datapath.cc/og.jpg">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;background:#0b0f1a;color:#e8eef8;line-height:1.65;min-height:100vh}
+header{position:sticky;top:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:12px 28px;background:rgba(11,15,26,.92);backdrop-filter:blur(12px);border-bottom:1px solid rgba(120,180,255,.1)}
+.logo{display:flex;align-items:center;gap:12px}
+.logo-icon{width:38px;height:38px;border-radius:9px;background-size:cover;background-position:center;background-image:url("../assets/logo.jpg");box-shadow:0 0 0 1px rgba(120,200,255,.2);flex-shrink:0}
+.logo-text{display:flex;flex-direction:column}
+.logo-title{font-weight:700;font-size:15px;letter-spacing:.05em;color:#fff}
+.logo-slogan{font-size:11px;color:#8eb4d8;font-weight:500}
+nav{display:flex;gap:22px}
+nav a{color:#9db0c9;text-decoration:none;font-size:14px;font-weight:500}
+nav a:hover{color:#fff}
+footer{text-align:center;padding:28px 16px;color:#5a6a82;font-size:13px;border-top:1px solid rgba(120,180,255,.07);margin-top:48px}
+@media(max-width:640px){header{padding:10px 14px;flex-wrap:wrap;gap:8px}.logo-slogan{font-size:10px}nav{width:100%;justify-content:center;gap:16px}}
+
+.article-wrap{max-width:680px;margin:0 auto;padding:36px 20px 60px}
+.back{display:inline-block;margin-bottom:28px;color:#7a8fa8;text-decoration:none;font-size:14px}
+.back:hover{color:#c0d4ee}
+.article-wrap h1{font-size:28px;font-weight:700;line-height:1.3;margin-bottom:10px;color:#fff;letter-spacing:-.02em}
+.meta{color:#6a7d96;font-size:14px;margin-bottom:36px}
+.article-wrap h2{font-size:20px;font-weight:600;margin:40px 0 16px;color:#d0e4ff}
+.article-wrap h3{font-size:17px;font-weight:600;margin:28px 0 12px;color:#b8d4f0}
+.article-wrap p{margin-bottom:16px;font-size:17px;color:#c8d4e6}
+.article-wrap ul,.article-wrap ol{margin:0 0 20px 22px;font-size:17px;color:#c8d4e6}
+.article-wrap li{margin-bottom:10px}
+.article-wrap a{color:#5ba3ff;text-decoration:none}
+.article-wrap a:hover{text-decoration:underline}
+.article-wrap strong{color:#eef4ff;font-weight:600}
+.figure{margin:28px 0;text-align:center}
+.figure img{display:block;max-width:100%;height:auto;margin:0 auto;border-radius:8px}
+.figure .cap{margin-top:10px;font-size:13px;color:#6a7d96;font-style:italic}
+
+.figure.phone img{max-width:300px}
+
+.callout{background:rgba(18,26,42,.7);border:1px solid rgba(120,180,255,.16);border-left:3px solid #5ba3ff;border-radius:10px;padding:18px 20px;margin:24px 0}
+.callout p:last-child{margin-bottom:0}
+.callout .ct{display:block;font-weight:600;color:#eef4ff;font-size:15px;margin-bottom:8px}
+.callout.warn{border-left-color:#ffb454}
+.callout.warn .ct{color:#ffd39b}
+.note{margin:18px 0 24px;padding:12px 16px;border-left:2px solid rgba(91,163,255,.45);background:rgba(91,163,255,.06);border-radius:0 8px 8px 0;font-size:14px;color:#8fa6c4}
+.note strong{color:#b9cbe4}
+.tbl{width:100%;border-collapse:collapse;margin:20px 0 26px;font-size:15px}
+.tbl th,.tbl td{text-align:left;padding:11px 12px;border-bottom:1px solid rgba(120,180,255,.12);vertical-align:top}
+.tbl th{color:#9db0c9;font-weight:600;font-size:13px;text-transform:uppercase;letter-spacing:.04em}
+.tbl td{color:#c8d4e6}
+.tbl td:last-child,.tbl th:last-child{white-space:nowrap;color:#d0e4ff}
+@media(max-width:560px){.tbl th,.tbl td{padding:9px 8px;font-size:14px}.tbl td:last-child,.tbl th:last-child{white-space:normal}}
+</style><!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+   (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+   m[i].l=1*new Date();
+   for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+   k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+   (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+
+   ym(111872984, "init", {
+        clickmap:true,
+        trackLinks:true,
+        accurateTrackBounce:true,
+        webvisor:true
+   });
+</script>
+
+<!-- /Yandex.Metrika counter --><script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why does it fail in the metro but work in the street?","acceptedAnswer":{"@type":"Answer","text":"In the metro the signal disappears in the tunnels and the phone changes towers more often. The connection drops and the app does not always reconnect by itself. Once you are back above ground, tap Connect again or switch airplane mode on for ten seconds."}},{"@type":"Question","name":"Why is it worse in the evening than in the morning?","acceptedAnswer":{"@type":"Answer","text":"The network is busy in the evening: at peak hours speed drops for everyone, and a VPN feels it more because its traffic travels further, to a server abroad. In the morning, on the same network and the same server, everything may work fine. No setting fixes this; another server, Wi-Fi or another time of day helps."}},{"@type":"Question","name":"Does changing the carrier help?","acceptedAnswer":{"@type":"Answer","text":"Sometimes. Carriers filter differently, so a connection that fails with one may work with another. But the approved list of addresses is compiled by the Ministry of Digital Development, and within one region the restrictions often match across carriers, so there is no guarantee."}}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Why a VPN does not work on mobile data","description":"Why a VPN does not work on mobile data: how to tell carrier restrictions from a subscription problem, three checks under a minute, and what to do if nothing helps.","image":["https://shield.datapath.cc/og.jpg"],"inLanguage":"en","datePublished":"2026-12-15","dateModified":"2026-12-15","author":{"@type":"Organization","name":"VPN-Shop","url":"https://shield.datapath.cc/","logo":{"@type":"ImageObject","url":"https://shield.datapath.cc/og.jpg","width":1200,"height":630}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://shield.datapath.cc/en/article-mobile-vpn.html"},"publisher":{"@type":"Organization","name":"VPN-Shop","logo":{"@type":"ImageObject","url":"https://shield.datapath.cc/og.jpg","width":1200,"height":630}}}
+</script>
+</head>
+<body><noscript><div><img src="https://mc.yandex.ru/watch/111872984" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<header>
+<div class="logo"><div class="logo-icon"></div><div class="logo-text"><div class="logo-title">VPN-SHOP</div><div class="logo-slogan">Simple solutions in difficult times</div></div></div>
+<nav><a href="index.html">Home</a><a href="articles.html">Articles</a><a href="contacts.html">Contacts</a><a href="../article-mobile-vpn.html" style="color:#5ba3ff">RU</a></nav>
+</header>
+
+<main><article class="article-wrap">
+<a href="articles.html" class="back">← All articles</a>
+<h1>Why a VPN does not work on mobile data</h1>
+<div class="meta">December 15, 2026 · @netgate</div>
+<p>The subscription works at home, but on mobile data the app will not connect, or the connection drops after a minute. Most often the network itself is the cause: the carrier restricts connections to a VPN. Here is how to check it in a minute, and what to do if that does not help.</p>
+
+<h2 id="why">1. Why it works at home but not on mobile data</h2>
+<p>Home Wi-Fi and mobile data are two different connections with different rules. At home the provider usually leaves a VPN alone. On mobile data your traffic passes through the carrier’s equipment, and that equipment can get in the way in three ways:</p><ul><li>it does not let the address of your server through, so the connection never starts;</li><li>it drops the connection a few seconds after it is established;</li><li>it slows it down so much that pages barely open.</li></ul><p>The whitelist mode is a separate case. During those periods mobile data opens only the addresses on an approved list; everything else does not get through. The carrier does not write that list: the Ministry of Digital Development compiles it and the carrier only sets up access to the services on it, as MegaFon describes on its own page (checked 15 December 2026). A server of an ordinary VPN is not on that list, so an ordinary VPN does not connect at all, even with a working subscription. The same page says the listed services need a 3G or 4G signal, and advises using Wi-Fi instead of mobile data.</p><div class="callout"><span class="ct">How our service works in whitelist mode</span><p>We have a plan called &quot;mobile subscription&quot;. It is made for networks where an ordinary VPN does not connect. The plan includes a practically free test so you can check that it works.</p><p>You can choose it in the bot: <a href="https://t.me/rmnp_bot?start=buy" target="_blank" rel="noopener">https://t.me/rmnp_bot?start=buy</a></p><p>The mobile subscription is provided AS IS: there is no guarantee that it will work on your network. That is why the plan includes a test: check it first.</p></div><p>Two more things are easy to mistake for a broken subscription. In the evening the network is busy: at peak hours speed drops for everyone, and a VPN feels it more because its traffic travels further, to a server abroad. Second, in the metro and on the road the phone moves between cell towers and the connection drops.</p>
+
+
+<h2 id="checks">2. How to tell it is the mobile network and not the subscription</h2>
+<p>Three checks, each under a minute. Do them in order.</p><ol><li>Turn on Wi-Fi on the same phone and, without changing anything in the app, open a site that did not open on mobile data. If it opens, the subscription is fine and the mobile network is the problem.</li><li>Refresh the subscription with the refresh button in the app and look at the server list. If the list is empty or the refresh does not go through, the problem is the subscription, not the network.</li><li>Pick another server and connect. Blocks usually target one address, so the next server may well work.</li></ol><div class="callout"><p>Works on Wi-Fi, fails on mobile data: the network is at fault. Fails everywhere: the subscription or the app is at fault. If the network does not let an ordinary VPN through, there is a mobile subscription for such networks, described in the first section.</p></div>
+
+
+<h2 id="helps">3. What actually helps</h2>
+<div><h3>Helps</h3><ul><li>Another server in the app. Switch to the next one and wait fifteen seconds, which is enough to see whether the connection comes up.</li><li>Another app. If you use Happ, try INCY on the same phone with the same subscription, and the other way round: apps behave differently on mobile networks.</li><li>A subscription refresh. The refresh button loads the server list again. If you have not refreshed it in months, some addresses may be out of date.</li><li>The mobile subscription. If an ordinary subscription does not work on mobile data, move to the mobile one: it is made for networks where an ordinary VPN does not connect, and it includes a test. The link is in the callout in the first section.</li><li>Wi-Fi, if it is within reach. In whitelist mode it works without restrictions, and it is the quickest way to check that the network is the problem.</li><li>Airplane mode for ten seconds, or a phone restart. Sometimes the phone holds on to a network where the connection no longer gets through, and everything works after it reconnects.</li><li>The web cabinet. Whether the subscription is active shows in the web cabinet, which opens from the bot.</li></ul></div><div><h3>Does not help</h3><ul><li>Reinstalling the app several times in a row. If the subscription is not refreshing, a fresh install will show the same thing.</li><li>Buying another ordinary subscription before you know the cause. First check that the current one is active and refresh it: for mobile networks there is the separate mobile subscription described above.</li><li>Installing one more free VPN &quot;just to check&quot;: on mobile data it runs into the same restriction.</li><li>Clearing the cache, changing phone settings at random, resetting the phone to factory settings. The cause is the network, and none of that changes it.</li><li>Tapping Connect many times in a row. If the address does not get through, the tenth tap will not help.</li></ul></div>
+
+
+<h2 id="support">4. What to do if nothing helped</h2>
+<p>If an ordinary subscription does not connect on mobile data and there is no Wi-Fi nearby, try the mobile subscription: it is made for such networks and includes a test. The link is in the callout in the first section.</p><p>If that does not help either, write to support, <a href="https://t.me/vnshop_support_bot" target="_blank" rel="noopener">@vnshop_support_bot</a>, straight into the bot chat. To settle it in one exchange, include:</p><ul><li>the app and its version: Happ or INCY, the version number is in the app settings;</li><li>the phone and system, for example Android 14 or an iPhone on iOS 18;</li><li>the carrier and the city;</li><li>what exactly happens: it does not connect, it connects and drops, or it connects but sites do not open;</li><li>whether it works on Wi-Fi;</li><li>which servers you tried.</li></ul><p>Take the screenshot on the app’s main screen at the moment it fails to connect: it shows the chosen server and the error message. If the server list is empty, include a screenshot of the subscription screen.</p><div class="callout"><span class="ct">Why the screenshot matters</span><p>It shows what is hard to put into words: which app, which server, which error text.</p></div>
+
+
+<h2 id="faq">5. Common questions</h2>
+<div><h3>Why does it fail in the metro but work in the street?</h3><p>In the metro the signal disappears in the tunnels and the phone changes towers more often. The connection drops and the app does not always reconnect by itself. Once you are back above ground, tap Connect again or switch airplane mode on for ten seconds.</p></div><div><h3>Why is it worse in the evening than in the morning?</h3><p>The network is busy in the evening: at peak hours speed drops for everyone, and a VPN feels it more because its traffic travels further, to a server abroad. In the morning, on the same network and the same server, everything may work fine. No setting fixes this; another server, Wi-Fi or another time of day helps.</p></div><div><h3>Does changing the carrier help?</h3><p>Sometimes. Carriers filter differently, so a connection that fails with one may work with another. But the approved list of addresses is compiled by the Ministry of Digital Development, and within one region the restrictions often match across carriers, so there is no guarantee.</p></div>
+
+<div class="note">Checked 15 December 2026. Apps, plans and support address come from the current settings of the VPN-SHOP service. The service is provided AS IS.</div>
+<h2 id="read-also">Read also</h2>
+<p><a href="article-russian-sites.html">Why Russian websites do not open from abroad</a>, <a href="article-vpn-choice.html">how to choose a VPN without overpaying</a> and <a href="article-ios-happ.html">how to install Happ (INCY) on iPhone and iPad</a>.</p>
+
+</article></main>
+<footer>© 2026 VPN-Shop · Technology, security, honest solutions</footer>
+</body></html>

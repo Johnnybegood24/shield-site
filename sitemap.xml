@@ -127,4 +127,20 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://shield.datapath.cc/article-vpn-choice.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shield.datapath.cc/en/article-vpn-choice.html"/>
   </url>
+  <url>
+    <loc>https://shield.datapath.cc/article-mobile-vpn.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://shield.datapath.cc/article-mobile-vpn.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shield.datapath.cc/en/article-mobile-vpn.html"/>
+  </url>
+  <url>
+    <loc>https://shield.datapath.cc/en/article-mobile-vpn.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://shield.datapath.cc/article-mobile-vpn.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shield.datapath.cc/en/article-mobile-vpn.html"/>
+  </url>
 </urlset>
