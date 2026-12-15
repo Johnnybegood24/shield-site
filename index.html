@@ -49,6 +49,18 @@ main{max-width:1080px;margin:0 auto;padding:0 20px}
 .pricing tbody tr:hover{background:rgba(60,130,230,.06)}
 .pricing .pr{display:block;color:#fff;font-weight:700;white-space:nowrap}
 .pricing .alt{display:block;color:#b9c9de;font-size:12px;margin-top:4px;white-space:nowrap}
+.useful{padding:6px 0 50px}
+.useful h2{font-size:24px;color:#fff;text-align:center;margin-bottom:8px}
+.useful-sub{color:#8a9bb5;font-size:14px;text-align:center;margin-bottom:20px}
+.useful-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.ucard{display:block;background:rgba(18,26,42,.7);border:1px solid rgba(120,180,255,.12);border-radius:12px;padding:20px 22px;text-decoration:none;color:inherit}
+.ucard:hover{border-color:rgba(120,180,255,.3)}
+.ucard h3{font-size:16px;color:#eef4ff;margin-bottom:8px;line-height:1.35}
+.ucard p{color:#8a9bb5;font-size:14px;margin:0}
+.useful-all{text-align:center;margin:18px 0 0;font-size:14px}
+.useful-all a{color:#5ba3ff;text-decoration:none}
+.useful-all a:hover{text-decoration:underline}
+@media(max-width:860px){.useful-grid{grid-template-columns:1fr}.useful h2{font-size:20px}}
 .pricing-note{color:#6b7d95;font-size:12px;text-align:center;margin-top:10px}
 .cta-center{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:16px}
 @media(max-width:640px){.pricing h2{font-size:20px}.pricing-sub{font-size:13px}}
@@ -136,6 +148,16 @@ main{max-width:1080px;margin:0 auto;padding:0 20px}
 <div class="cta-center"><a href="https://t.me/rmnp_bot?start=buy" class="cta" target="_blank" rel="noopener">Выбрать тариф в Telegram</a><a href="https://cab.datapath.cc" class="cta cta-alt" target="_blank" rel="noopener">Оплатить в веб-кабинете</a></div>
 </section>
 
+<section class="useful">
+<h2>Полезное</h2>
+<p class="useful-sub">Инструкции и разборы из блога VPN-Shop</p>
+<div class="useful-grid">
+<a class="ucard" href="article-russian-sites.html"><h3>Российские сайты за границей: Госуслуги, банки, ведомства и маркетплейсы</h3><p>Почему российский сайт не открывается за границей: сертификаты Минцифры, ограничения VPN и зарубежных адресов, шаги для телефона и ноутбука.</p></a>
+<a class="ucard" href="article-mobile-vpn.html"><h3>Почему VPN не работает на мобильном интернете</h3><p>Почему VPN не работает в мобильной сети: как отличить ограничения оператора от проблемы с подпиской, три проверки на минуту и что делать, если не помогло.</p></a>
+<a class="ucard" href="article-ios-happ.html"><h3>Установка Happ (INCY) на устройства iOS в России</h3><p>Как сменить регион App Store на Казахстан или Беларусь, чтобы установить Happ и INCY на iPhone и iPad.</p></a>
+</div>
+<p class="useful-all"><a href="articles.html">Все статьи →</a></p>
+</section>
 </main>
 <footer>© 2026 VPN-Shop · Технологии, безопасность, честные решения</footer>
 </body></html>

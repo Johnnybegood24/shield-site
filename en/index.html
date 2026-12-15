@@ -49,6 +49,18 @@ main{max-width:1080px;margin:0 auto;padding:0 20px}
 .pricing tbody tr:hover{background:rgba(60,130,230,.06)}
 .pricing .pr{display:block;color:#fff;font-weight:700;white-space:nowrap}
 .pricing .alt{display:block;color:#b9c9de;font-size:12px;margin-top:4px;white-space:nowrap}
+.useful{padding:6px 0 50px}
+.useful h2{font-size:24px;color:#fff;text-align:center;margin-bottom:8px}
+.useful-sub{color:#8a9bb5;font-size:14px;text-align:center;margin-bottom:20px}
+.useful-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.ucard{display:block;background:rgba(18,26,42,.7);border:1px solid rgba(120,180,255,.12);border-radius:12px;padding:20px 22px;text-decoration:none;color:inherit}
+.ucard:hover{border-color:rgba(120,180,255,.3)}
+.ucard h3{font-size:16px;color:#eef4ff;margin-bottom:8px;line-height:1.35}
+.ucard p{color:#8a9bb5;font-size:14px;margin:0}
+.useful-all{text-align:center;margin:18px 0 0;font-size:14px}
+.useful-all a{color:#5ba3ff;text-decoration:none}
+.useful-all a:hover{text-decoration:underline}
+@media(max-width:860px){.useful-grid{grid-template-columns:1fr}.useful h2{font-size:20px}}
 .pricing-note{color:#6b7d95;font-size:12px;text-align:center;margin-top:10px}
 .cta-center{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:16px}
 @media(max-width:640px){.pricing h2{font-size:20px}.pricing-sub{font-size:13px}}
@@ -136,6 +148,16 @@ main{max-width:1080px;margin:0 auto;padding:0 20px}
 <div class="cta-center"><a href="https://t.me/rmnp_bot?start=buy" class="cta" target="_blank" rel="noopener">Choose a plan in Telegram</a><a href="https://cab.datapath.cc" class="cta cta-alt" target="_blank" rel="noopener">Pay in the web cabinet</a></div>
 </section>
 
+<section class="useful">
+<h2>Useful reading</h2>
+<p class="useful-sub">Guides and explainers from the VPN-Shop blog</p>
+<div class="useful-grid">
+<a class="ucard" href="article-russian-sites.html"><h3>Russian websites from abroad: Gosuslugi, banks, government services and marketplaces</h3><p>Why a Russian site does not open from abroad: Mintsifry certificates, VPN and foreign-address restrictions, steps for a phone and a laptop.</p></a>
+<a class="ucard" href="article-mobile-vpn.html"><h3>Why a VPN does not work on mobile data</h3><p>Why a VPN does not work on mobile data: how to tell carrier restrictions from a subscription problem, three checks under a minute, and what to do if nothing helps.</p></a>
+<a class="ucard" href="article-ios-happ.html"><h3>Installing Happ (INCY) on iOS devices in Russia</h3><p>How to switch your App Store region to Kazakhstan or Belarus to install Happ and INCY on iPhone and iPad.</p></a>
+</div>
+<p class="useful-all"><a href="articles.html">All articles →</a></p>
+</section>
 </main>
 <footer>© 2026 VPN-Shop · Technology, security, honest solutions</footer>
 </body></html>
