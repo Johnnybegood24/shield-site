@@ -66,14 +66,20 @@ main{max-width:1080px;margin:0 auto;padding:0 20px}
 @media(max-width:640px){.pricing h2{font-size:20px}.pricing-sub{font-size:13px}}
 
 @media(max-width:640px){
-.pricing table{min-width:0;font-size:11px}
-.pricing th,.pricing td{padding:8px 3px}
-.pricing thead th{font-size:10px;letter-spacing:0}
-.pricing tbody th{font-size:13px;width:40px}
-.pricing .pr{font-size:11px}
-.pricing .alt{font-size:10px;margin-top:3px}
-.tbl-wrap{overflow-x:visible}
+.pricing table{min-width:520px;font-size:13px}
+.pricing th,.pricing td{padding:10px 6px}
+.pricing thead th{font-size:12px;letter-spacing:0}
+.pricing tbody th{font-size:14px;width:60px}
+.pricing thead th:first-child{width:60px}
+.pricing .pr{font-size:13px}
+.pricing .alt{font-size:11px;margin-top:3px}
+.tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
 }
+.tbl-outer{position:relative}
+.tbl-outer::after{content:"";position:absolute;top:1px;right:1px;bottom:1px;width:38px;pointer-events:none;opacity:0;transition:opacity .18s;border-radius:0 11px 11px 0;background:linear-gradient(to left,rgba(11,15,26,.95),rgba(11,15,26,0))}
+.tbl-outer.more-right::after{opacity:1}
+.tbl-hint{display:none;font-size:12px;color:#8a9bb5;text-align:center;margin-top:8px}
+@media(max-width:640px){.tbl-hint{display:block}}
 </style><!-- Yandex.Metrika counter -->
 <script type="text/javascript">
    (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
@@ -132,7 +138,7 @@ main{max-width:1080px;margin:0 auto;padding:0 20px}
 <section class="pricing" id="prices">
 <h2>Тарифы</h2>
 <p class="pricing-sub">Выбери срок и количество устройств. Оплатить можно звёздами Telegram, картой или криптой — в боте или в веб-кабинете.</p>
-<div class="tbl-wrap">
+<div class="tbl-outer"><div class="tbl-wrap">
 <table>
 <thead><tr><th>Устройств</th><th>1 месяц</th><th>2 месяца</th><th>6 месяцев</th><th>12 месяцев</th></tr></thead>
 <tbody>
@@ -143,6 +149,8 @@ main{max-width:1080px;margin:0 auto;padding:0 20px}
 <tr><th scope="row">5</th><td><span class="pr">855 ⭐</span><span class="alt">8,4 $ · 600 ₽</span></td><td><span class="pr">1 600 ⭐</span><span class="alt">15,6 $ · 1 120 ₽</span></td><td><span class="pr">4 275 ⭐</span><span class="alt">41,9 $ · 3 000 ₽</span></td><td><span class="pr">6 830 ⭐</span><span class="alt">66,0 $ · 4 800 ₽</span></td></tr>
 </tbody>
 </table>
+</div>
+<p class="tbl-hint">Прокрутите вбок, чтобы увидеть все сроки →</p>
 </div>
 <p class="pricing-note">Цена за весь срок, не за месяц.</p>
 <div class="cta-center"><a href="https://t.me/rmnp_bot?start=buy" class="cta" target="_blank" rel="noopener">Выбрать тариф в Telegram</a><a href="https://cab.datapath.cc" class="cta cta-alt" target="_blank" rel="noopener">Оплатить в веб-кабинете</a></div>
@@ -160,4 +168,11 @@ main{max-width:1080px;margin:0 auto;padding:0 20px}
 </section>
 </main>
 <footer>© 2026 VPN-Shop · Технологии, безопасность, честные решения</footer>
+<script>
+(function(){
+  var wraps=document.querySelectorAll('.tbl-wrap');
+  function upd(w){var more=w.scrollWidth-w.clientWidth-w.scrollLeft>4;if(w.parentNode){w.parentNode.classList.toggle('more-right',more);}}
+  for(var i=0;i<wraps.length;i++){(function(w){upd(w);w.addEventListener('scroll',function(){upd(w);},{passive:true});window.addEventListener('resize',function(){upd(w);});window.addEventListener('orientationchange',function(){setTimeout(function(){upd(w);},200);});})(wraps[i]);}
+})();
+</script>
 </body></html>
