@@ -3,7 +3,7 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://shield.datapath.cc/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="ru" href="https://shield.datapath.cc/"/>
@@ -12,7 +12,7 @@
   </url>
   <url>
     <loc>https://shield.datapath.cc/en/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="ru" href="https://shield.datapath.cc/"/>
@@ -180,5 +180,23 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://shield.datapath.cc/article-mobile-vpn.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://shield.datapath.cc/en/article-mobile-vpn.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shield.datapath.cc/article-mobile-vpn.html"/>
+  </url>
+  <url>
+    <loc>https://shield.datapath.cc/privacy.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://shield.datapath.cc/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shield.datapath.cc/en/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shield.datapath.cc/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://shield.datapath.cc/en/privacy.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://shield.datapath.cc/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shield.datapath.cc/en/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shield.datapath.cc/privacy.html"/>
   </url>
 </urlset>
