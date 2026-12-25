@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="UTF-8"><title>Лимит устройств: как удалить устройство из подписки</title>
+<meta name="description" content="Как устроен лимит устройств в подписке VPN-SHOP: где найти список устройств в боте @rmnp_bot и в веб-кабинете, как удалить устройство и что будет после удаления.">
+<link rel="alternate" hreflang="ru" href="https://shield.datapath.cc/article-devices.html">
+<link rel="alternate" hreflang="en" href="https://shield.datapath.cc/en/article-devices.html">
+<link rel="alternate" hreflang="x-default" href="https://shield.datapath.cc/article-devices.html">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;background:#0b0f1a;color:#e8eef8;line-height:1.65;min-height:100vh}
+header{position:sticky;top:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:12px 28px;background:rgba(11,15,26,.92);backdrop-filter:blur(12px);border-bottom:1px solid rgba(120,180,255,.1)}
+.logo{display:flex;align-items:center;gap:12px}
+.logo-icon{width:38px;height:38px;border-radius:9px;background-size:cover;background-position:center;background-image:url("assets/logo.jpg");box-shadow:0 0 0 1px rgba(120,200,255,.2);flex-shrink:0}
+.logo-text{display:flex;flex-direction:column}
+.logo-title{font-weight:700;font-size:15px;letter-spacing:.05em;color:#fff}
+.logo-slogan{font-size:11px;color:#8eb4d8;font-weight:500}
+nav{display:flex;gap:22px}
+nav a{color:#9db0c9;text-decoration:none;font-size:14px;font-weight:500}
+nav a:hover{color:#fff}
+footer{text-align:center;padding:28px 16px;color:#5a6a82;font-size:13px;border-top:1px solid rgba(120,180,255,.07);margin-top:48px}
+footer a{color:#7a8fa8;text-decoration:none}
+footer a:hover{color:#c0d4ee}
+@media(max-width:640px){header{padding:10px 14px;flex-wrap:wrap;gap:8px}.logo-slogan{font-size:10px}nav{width:100%;justify-content:center;gap:16px}}
+
+.article-wrap{max-width:680px;margin:0 auto;padding:36px 20px 60px}
+.back{display:inline-block;margin-bottom:28px;color:#7a8fa8;text-decoration:none;font-size:14px}
+.back:hover{color:#c0d4ee}
+.article-wrap h1{font-size:28px;font-weight:700;line-height:1.3;margin-bottom:10px;color:#fff;letter-spacing:-.02em}
+.meta{color:#6a7d96;font-size:14px;margin-bottom:36px}
+.article-wrap h2{font-size:20px;font-weight:600;margin:40px 0 16px;color:#d0e4ff}
+.article-wrap h3{font-size:17px;font-weight:600;margin:28px 0 12px;color:#b8d4f0}
+.article-wrap p{margin-bottom:16px;font-size:17px;color:#c8d4e6}
+.article-wrap ul,.article-wrap ol{margin:0 0 20px 22px;font-size:17px;color:#c8d4e6}
+.article-wrap li{margin-bottom:10px}
+.article-wrap a{color:#5ba3ff;text-decoration:none}
+.article-wrap a:hover{text-decoration:underline}
+.article-wrap strong{color:#eef4ff;font-weight:600}
+.figure{margin:28px 0;text-align:center}
+.figure img{display:block;max-width:100%;height:auto;margin:0 auto;border-radius:8px}
+.figure .cap{margin-top:10px;font-size:13px;color:#6a7d96;font-style:italic}
+
+.figure.phone img{max-width:300px}
+.figure.shot img{max-width:420px}
+
+.callout{background:rgba(18,26,42,.7);border:1px solid rgba(120,180,255,.16);border-left:3px solid #5ba3ff;border-radius:10px;padding:18px 20px;margin:24px 0}
+.callout p:last-child{margin-bottom:0}
+.callout .ct{display:block;font-weight:600;color:#eef4ff;font-size:15px;margin-bottom:8px}
+.callout.warn{border-left-color:#ffb454}
+.callout.warn .ct{color:#ffd39b}
+.note{margin:18px 0 24px;padding:12px 16px;border-left:2px solid rgba(91,163,255,.45);background:rgba(91,163,255,.06);border-radius:0 8px 8px 0;font-size:14px;color:#8fa6c4}
+.note strong{color:#b9cbe4}
+.tbl{width:100%;border-collapse:collapse;margin:20px 0 26px;font-size:15px}
+.tbl th,.tbl td{text-align:left;padding:11px 12px;border-bottom:1px solid rgba(120,180,255,.12);vertical-align:top}
+.tbl th{color:#9db0c9;font-weight:600;font-size:13px;text-transform:uppercase;letter-spacing:.04em}
+.tbl td{color:#c8d4e6}
+.tbl td:last-child,.tbl th:last-child{white-space:nowrap;color:#d0e4ff}
+@media(max-width:560px){.tbl th,.tbl td{padding:9px 8px;font-size:14px}.tbl td:last-child,.tbl th:last-child{white-space:normal}}
+.buy{background:rgba(18,26,42,.7);border:1px solid rgba(120,180,255,.16);border-left:3px solid #5ba3ff;border-radius:10px;padding:18px 20px;margin:32px 0 24px}
+.buy .bt{display:block;font-weight:600;color:#eef4ff;font-size:15px;margin-bottom:8px}
+.buy p{margin-bottom:14px;font-size:16px}
+.buy .btn{display:inline-block;background:linear-gradient(135deg,#3b82f6,#2563eb);color:#fff;padding:12px 22px;border-radius:10px;text-decoration:none;font-weight:600;font-size:15px;box-shadow:0 4px 18px rgba(37,99,235,.35)}
+.buy .btn:hover{text-decoration:none;filter:brightness(1.08)}
+.buy .alt{font-size:14px;color:#8fa6c4;margin:14px 0 0}
+</style><!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+   (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+   m[i].l=1*new Date();
+   for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+   k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+   (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+
+   ym(111872984, "init", {
+        clickmap:true,
+        trackLinks:true,
+        accurateTrackBounce:true,
+        webvisor:true
+   });
+</script>
+
+<!-- /Yandex.Metrika counter -->
+<link rel="canonical" href="https://shield.datapath.cc/article-devices.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="VPN-SHOP">
+<meta property="og:title" content="Лимит устройств: как удалить устройство из подписки">
+<meta property="og:description" content="Как устроен лимит устройств в подписке VPN-SHOP: где найти список устройств в боте @rmnp_bot и в веб-кабинете, как удалить устройство и что будет после удаления.">
+<meta property="og:url" content="https://shield.datapath.cc/article-devices.html">
+<meta property="og:image" content="https://shield.datapath.cc/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ru_RU">
+<meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"После удаления устройства подписка пропадёт?","acceptedAnswer":{"@type":"Answer","text":"Нет. Подписка и срок остаются на месте, освобождается только место в лимите."}},{"@type":"Question","name":"Сколько устройств можно подключить?","acceptedAnswer":{"@type":"Answer","text":"Столько, сколько оплачено в тарифе. Если мест не хватает, количество устройств можно увеличить в боте или в веб-кабинете."}},{"@type":"Question","name":"Что делает «Удалить все устройства»?","acceptedAnswer":{"@type":"Answer","text":"Освобождает все места сразу. После этого каждое устройство нужно подключать заново по ссылке подписки."}},{"@type":"Question","name":"Удалил устройство по ошибке. Что делать?","acceptedAnswer":{"@type":"Answer","text":"Подключите его заново по ссылке подписки. Место уже свободно, поэтому подключение пройдёт как обычно."}},{"@type":"Question","name":"Удаление в боте и в кабинете — это одно и то же?","acceptedAnswer":{"@type":"Answer","text":"Да. Список устройств общий, поэтому удаление в одном месте видно и в другом."}}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Лимит устройств: как удалить устройство из подписки","description":"Как устроен лимит устройств в подписке VPN-SHOP: где найти список устройств в боте @rmnp_bot и в веб-кабинете, как удалить устройство и что будет после удаления.","image":["https://shield.datapath.cc/og.jpg"],"inLanguage":"ru","datePublished":"2026-12-25","dateModified":"2026-12-25","author":{"@type":"Organization","name":"VPN-SHOP","url":"https://shield.datapath.cc/","logo":{"@type":"ImageObject","url":"https://shield.datapath.cc/og.jpg","width":1200,"height":630}},"publisher":{"@type":"Organization","name":"VPN-SHOP","url":"https://shield.datapath.cc/","logo":{"@type":"ImageObject","url":"https://shield.datapath.cc/og.jpg","width":1200,"height":630}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://shield.datapath.cc/article-devices.html"}}
+</script>
+</head><body><noscript><div><img src="https://mc.yandex.ru/watch/111872984" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<header>
+<div class="logo"><div class="logo-icon"></div><div class="logo-text"><div class="logo-title">VPN-SHOP</div><div class="logo-slogan">Простые решения в сложные времена</div></div></div>
+<nav><a href="index.html">Главная</a><a href="articles.html">Статьи</a><a href="contacts.html">Контакты</a><a href="en/articles.html" style="color:#5ba3ff">EN</a></nav>
+</header>
+<main><article class="article-wrap">
+<a href="articles.html" class="back">← Все статьи</a>
+<h1>Лимит устройств: как удалить устройство из подписки</h1>
+<div class="meta">25 декабря 2026 · @netgate</div>
+
+<p>Подписка VPN-SHOP привязана к устройствам: у каждого тарифа свой лимит, и каждое подключение занимает в нём место. Поэтому новое устройство иногда не подключается, хотя подписка оплачена: свободных мест просто нет. Освободить место можно за минуту. Ниже по шагам: как устроен лимит, где посмотреть список устройств в боте и в веб-кабинете, как удалить устройство и что будет после удаления.</p>
+
+<h2 id="limit">1. Как устроен лимит устройств</h2>
+
+<p>Подписка привязана к устройствам по HWID: у каждого устройства свой технический идентификатор. Сервер запоминает его при подключении и держит место в лимите занятым.</p>
+
+<p>Лимит задаётся тарифом. Подписка на одно устройство пустит одно устройство, на два — два. Сверх лимита подключиться не получится, пока одно из устройств не освободит место.</p>
+
+<p>Место занимает любое подключение. Переустановили приложение — старое подключение может остаться в списке и продолжать держать место. Купили новый телефон — старое устройство тоже остаётся в списке, пока вы его не удалите. Поставили второе приложение на проверку — это ещё одно место.</p>
+
+<p>Список устройств общий для бота и веб-кабинета. Удалили устройство в боте — оно исчезло и в кабинете.</p>
+
+<h2 id="bot">2. Как удалить устройство в боте @rmnp_bot</h2>
+
+<ol>
+<li>Откройте <a href="https://t.me/rmnp_bot" target="_blank" rel="noopener">@rmnp_bot</a> и свою подписку.</li>
+<li>Нажмите «Устройства». Появится «Ваши устройства (1/1)» и список ниже: в нём каждое подключённое устройство с датой подключения.</li>
+</ol>
+
+<div class="figure shot"><img src="assets/device-list-bot.jpg" width="840" height="676" alt="Список устройств в боте" loading="lazy"><div class="cap">Список устройств в боте</div></div>
+
+<ol start="3">
+<li>Нажмите на устройство. Откроется карточка: модель, система, приложение и дата подключения.</li>
+</ol>
+
+<div class="figure shot"><img src="assets/device-card-bot.jpg" width="840" height="563" alt="Карточка устройства в боте" loading="lazy"><div class="cap">Карточка устройства в боте</div></div>
+
+<ol start="4">
+<li>Нажмите «Удалить». Место освобождается сразу.</li>
+</ol>
+
+<div class="note">В списке устройств есть ещё две кнопки. «Удалить все устройства» освобождает все места разом. «Перевыпустить ссылку» делает новую ссылку подписки.</div>
+
+<h2 id="cabinet">3. Как удалить устройство в веб-кабинете</h2>
+
+<ol>
+<li>Откройте <a href="https://cab.datapath.cc" target="_blank" rel="noopener">cab.datapath.cc</a> и войдите в кабинет.</li>
+<li>На главной найдите блок «Мои устройства». В нём видно, сколько мест занято: например, «1 из 1».</li>
+</ol>
+
+<div class="figure shot"><img src="assets/device-list-cabinet.jpg" width="840" height="687" alt="Блок «Мои устройства» в веб-кабинете" loading="lazy"><div class="cap">Блок «Мои устройства» в кабинете</div></div>
+
+<ol start="3">
+<li>Нажмите на устройство. Откроется карточка с моделью, системой, приложением и датой подключения.</li>
+</ol>
+
+<div class="figure shot"><img src="assets/device-card-cabinet.jpg" width="840" height="981" alt="Карточка устройства в веб-кабинете" loading="lazy"><div class="cap">Карточка устройства в кабинете</div></div>
+
+<ol start="4">
+<li>Нажмите «Удалить». Кнопка «Сохранить» сохраняет изменения в карточке, например новое имя устройства.</li>
+</ol>
+
+<h2 id="posle">4. Что происходит после удаления</h2>
+
+<p>Место в лимите освобождается сразу. Его можно занять другим устройством.</p>
+
+<p>Устройство исчезает из списка, но приложение на телефоне остаётся. Отключается только подключение.</p>
+
+<p>Чтобы вернуть устройство, подключите его заново по ссылке подписки: в боте кнопка «Подключиться», в веб-кабинете ссылка на подписку.</p>
+
+<p>Срок и оплата не меняются. Удаление устройства не влияет ни на подписку, ни на остальные устройства в ней.</p>
+
+<h2 id="kogda">5. Когда удалять устройство</h2>
+
+<ul>
+<li>Продали или отдали телефон: старое подключение больше не нужно.</li>
+<li>Переустановили приложение: в списке осталось старое подключение.</li>
+<li>Поставили второе приложение на проверку и хотите вернуть место.</li>
+<li>Купили новый телефон и переносите подключение.</li>
+</ul>
+
+<h2 id="pomnit">6. Что важно помнить</h2>
+
+<div class="callout warn"><span class="ct">Две вещи, о которых легко пожалеть</span>
+<p>Не удаляйте устройство, с которого подключаетесь сейчас, если не готовы заново вставить ссылку подписки. После удаления оно отключится, и вернуть его можно только повторным подключением.</p>
+<p>Не перевыпускайте ссылку без необходимости. После перевыпуска старые устройства отвалятся, и подключать их придётся заново.</p>
+</div>
+
+<h2 id="faq">7. Частые вопросы</h2>
+
+<h3>После удаления устройства подписка пропадёт?</h3>
+<p>Нет. Подписка и срок остаются на месте, освобождается только место в лимите.</p>
+
+<h3>Сколько устройств можно подключить?</h3>
+<p>Столько, сколько оплачено в тарифе. Если мест не хватает, количество устройств можно увеличить в боте или в веб-кабинете.</p>
+
+<h3>Что делает «Удалить все устройства»?</h3>
+<p>Освобождает все места сразу. После этого каждое устройство нужно подключать заново по ссылке подписки.</p>
+
+<h3>Удалил устройство по ошибке. Что делать?</h3>
+<p>Подключите его заново по ссылке подписки. Место уже свободно, поэтому подключение пройдёт как обычно.</p>
+
+<h3>Удаление в боте и в кабинете — это одно и то же?</h3>
+<p>Да. Список устройств общий, поэтому удаление в одном месте видно и в другом.</p>
+
+<h3>Если что-то не получается?</h3>
+<p>Напишите в поддержку: <a href="https://t.me/vnshop_support_bot" target="_blank" rel="noopener">@vnshop_support_bot</a>. Укажите устройство и приложение, а если можно, приложите скриншот списка устройств.</p>
+
+<div class="note">Проверено 25 декабря 2026. Названия кнопок и разделов — из текущих экранов бота @rmnp_bot и веб-кабинета cab.datapath.cc.</div>
+
+<div class="buy"><span class="bt">Подписка VPN-SHOP</span>
+<p>Если мест в лимите не хватает, количество устройств можно увеличить в боте или в веб-кабинете.</p>
+<p>Тест на 1 день — бесплатно, для новых пользователей.</p>
+<a class="btn" href="https://t.me/rmnp_bot?start=buy" target="_blank" rel="noopener">Выбрать тариф в Telegram</a>
+<p class="alt">Тарифы, способы оплаты и подключение — <a href="article-vpn-shop.html#stoimost">в инструкции</a>.</p>
+</div>
+
+<h2 id="chitat-takzhe">Читайте также</h2>
+<p><a href="article-multi-device.html">Как добавить подписку на второе устройство</a> и <a href="article-vpn-shop.html">как подключить подписку и оплатить</a>.</p>
+
+</article></main>
+<footer>© 2026 VPN-SHOP · Технологии, безопасность, честные решения · <a href="privacy.html">Политика конфиденциальности</a> · <a href="https://vpnshop-guide.blogspot.com/">Блог</a></footer>
+</body></html>

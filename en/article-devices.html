@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><title>Device limit: how to remove a device from your subscription</title>
+<meta name="description" content="How the device limit works in a VPN-Shop subscription: where to find the device list in the @rmnp_bot bot and in the web-cabinet, how to remove a device and what happens after removal.">
+<link rel="alternate" hreflang="ru" href="https://shield.datapath.cc/article-devices.html">
+<link rel="alternate" hreflang="en" href="https://shield.datapath.cc/en/article-devices.html">
+<link rel="alternate" hreflang="x-default" href="https://shield.datapath.cc/article-devices.html">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;background:#0b0f1a;color:#e8eef8;line-height:1.65;min-height:100vh}
+header{position:sticky;top:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:12px 28px;background:rgba(11,15,26,.92);backdrop-filter:blur(12px);border-bottom:1px solid rgba(120,180,255,.1)}
+.logo{display:flex;align-items:center;gap:12px}
+.logo-icon{width:38px;height:38px;border-radius:9px;background-size:cover;background-position:center;background-image:url("assets/logo.jpg");box-shadow:0 0 0 1px rgba(120,200,255,.2);flex-shrink:0}
+.logo-text{display:flex;flex-direction:column}
+.logo-title{font-weight:700;font-size:15px;letter-spacing:.05em;color:#fff}
+.logo-slogan{font-size:11px;color:#8eb4d8;font-weight:500}
+nav{display:flex;gap:22px}
+nav a{color:#9db0c9;text-decoration:none;font-size:14px;font-weight:500}
+nav a:hover{color:#fff}
+footer{text-align:center;padding:28px 16px;color:#5a6a82;font-size:13px;border-top:1px solid rgba(120,180,255,.07);margin-top:48px}
+footer a{color:#7a8fa8;text-decoration:none}
+footer a:hover{color:#c0d4ee}
+@media(max-width:640px){header{padding:10px 14px;flex-wrap:wrap;gap:8px}.logo-slogan{font-size:10px}nav{width:100%;justify-content:center;gap:16px}}
+
+.article-wrap{max-width:680px;margin:0 auto;padding:36px 20px 60px}
+.back{display:inline-block;margin-bottom:28px;color:#7a8fa8;text-decoration:none;font-size:14px}
+.back:hover{color:#c0d4ee}
+.article-wrap h1{font-size:28px;font-weight:700;line-height:1.3;margin-bottom:10px;color:#fff;letter-spacing:-.02em}
+.meta{color:#6a7d96;font-size:14px;margin-bottom:36px}
+.article-wrap h2{font-size:20px;font-weight:600;margin:40px 0 16px;color:#d0e4ff}
+.article-wrap h3{font-size:17px;font-weight:600;margin:28px 0 12px;color:#b8d4f0}
+.article-wrap p{margin-bottom:16px;font-size:17px;color:#c8d4e6}
+.article-wrap ul,.article-wrap ol{margin:0 0 20px 22px;font-size:17px;color:#c8d4e6}
+.article-wrap li{margin-bottom:10px}
+.article-wrap a{color:#5ba3ff;text-decoration:none}
+.article-wrap a:hover{text-decoration:underline}
+.article-wrap strong{color:#eef4ff;font-weight:600}
+.figure{margin:28px 0;text-align:center}
+.figure img{display:block;max-width:100%;height:auto;margin:0 auto;border-radius:8px}
+.figure .cap{margin-top:10px;font-size:13px;color:#6a7d96;font-style:italic}
+
+.figure.phone img{max-width:300px}
+.figure.shot img{max-width:420px}
+
+.callout{background:rgba(18,26,42,.7);border:1px solid rgba(120,180,255,.16);border-left:3px solid #5ba3ff;border-radius:10px;padding:18px 20px;margin:24px 0}
+.callout p:last-child{margin-bottom:0}
+.callout .ct{display:block;font-weight:600;color:#eef4ff;font-size:15px;margin-bottom:8px}
+.callout.warn{border-left-color:#ffb454}
+.callout.warn .ct{color:#ffd39b}
+.note{margin:18px 0 24px;padding:12px 16px;border-left:2px solid rgba(91,163,255,.45);background:rgba(91,163,255,.06);border-radius:0 8px 8px 0;font-size:14px;color:#8fa6c4}
+.note strong{color:#b9cbe4}
+.tbl{width:100%;border-collapse:collapse;margin:20px 0 26px;font-size:15px}
+.tbl th,.tbl td{text-align:left;padding:11px 12px;border-bottom:1px solid rgba(120,180,255,.12);vertical-align:top}
+.tbl th{color:#9db0c9;font-weight:600;font-size:13px;text-transform:uppercase;letter-spacing:.04em}
+.tbl td{color:#c8d4e6}
+.tbl td:last-child,.tbl th:last-child{white-space:nowrap;color:#d0e4ff}
+@media(max-width:560px){.tbl th,.tbl td{padding:9px 8px;font-size:14px}.tbl td:last-child,.tbl th:last-child{white-space:normal}}
+.buy{background:rgba(18,26,42,.7);border:1px solid rgba(120,180,255,.16);border-left:3px solid #5ba3ff;border-radius:10px;padding:18px 20px;margin:32px 0 24px}
+.buy .bt{display:block;font-weight:600;color:#eef4ff;font-size:15px;margin-bottom:8px}
+.buy p{margin-bottom:14px;font-size:16px}
+.buy .btn{display:inline-block;background:linear-gradient(135deg,#3b82f6,#2563eb);color:#fff;padding:12px 22px;border-radius:10px;text-decoration:none;font-weight:600;font-size:15px;box-shadow:0 4px 18px rgba(37,99,235,.35)}
+.buy .btn:hover{text-decoration:none;filter:brightness(1.08)}
+.buy .alt{font-size:14px;color:#8fa6c4;margin:14px 0 0}
+</style><!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+   (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+   m[i].l=1*new Date();
+   for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+   k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+   (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+
+   ym(111872984, "init", {
+        clickmap:true,
+        trackLinks:true,
+        accurateTrackBounce:true,
+        webvisor:true
+   });
+</script>
+
+<!-- /Yandex.Metrika counter --><link rel="canonical" href="https://shield.datapath.cc/en/article-devices.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="VPN-Shop">
+<meta property="og:title" content="Device limit: how to remove a device from your subscription">
+<meta property="og:description" content="How the device limit works in a VPN-Shop subscription: where to find the device list in the @rmnp_bot bot and in the web-cabinet, how to remove a device and what happens after removal.">
+<meta property="og:url" content="https://shield.datapath.cc/en/article-devices.html">
+<meta property="og:image" content="https://shield.datapath.cc/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Will the subscription disappear after I remove a device?","acceptedAnswer":{"@type":"Answer","text":"No. The subscription and its term stay in place; only a place in the limit is freed."}},{"@type":"Question","name":"How many devices can I connect?","acceptedAnswer":{"@type":"Answer","text":"As many as you paid for in the plan. If places are short, the number of devices can be raised in the bot or in the web-cabinet."}},{"@type":"Question","name":"What does «Delete all devices» do?","acceptedAnswer":{"@type":"Answer","text":"It frees all places at once. After that every device has to be connected again using the subscription link."}},{"@type":"Question","name":"I removed a device by mistake. What should I do?","acceptedAnswer":{"@type":"Answer","text":"Connect it again using the subscription link. The place is already free, so the connection goes through as usual."}},{"@type":"Question","name":"Is removal in the bot the same as in the cabinet?","acceptedAnswer":{"@type":"Answer","text":"Yes. The device list is shared, so a removal in one place shows up in the other."}}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Device limit: how to remove a device from your subscription","description":"How the device limit works in a VPN-Shop subscription: where to find the device list in the @rmnp_bot bot and in the web-cabinet, how to remove a device and what happens after removal.","image":["https://shield.datapath.cc/og.jpg"],"inLanguage":"en","datePublished":"2026-12-25","dateModified":"2026-12-25","author":{"@type":"Organization","name":"VPN-Shop","url":"https://shield.datapath.cc/","logo":{"@type":"ImageObject","url":"https://shield.datapath.cc/og.jpg","width":1200,"height":630}},"publisher":{"@type":"Organization","name":"VPN-Shop","url":"https://shield.datapath.cc/","logo":{"@type":"ImageObject","url":"https://shield.datapath.cc/og.jpg","width":1200,"height":630}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://shield.datapath.cc/en/article-devices.html"}}
+</script>
+</head><body><noscript><div><img src="https://mc.yandex.ru/watch/111872984" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<header>
+<div class="logo"><div class="logo-icon"></div><div class="logo-text"><div class="logo-title">VPN-SHOP</div><div class="logo-slogan">Simple solutions in difficult times</div></div></div>
+<nav><a href="index.html">Home</a><a href="articles.html">Articles</a><a href="contacts.html">Contacts</a><a href="../article-devices.html" style="color:#5ba3ff">RU</a></nav>
+</header>
+<main><article class="article-wrap">
+<a href="articles.html" class="back">← All articles</a>
+<h1>Device limit: how to remove a device from your subscription</h1>
+<div class="meta">December 25, 2026 · @netgate</div>
+
+<p>A VPN-Shop subscription is tied to devices: every plan has its own limit, and every connection takes a place in it. That is why a new device sometimes will not connect even though the subscription is paid: there are simply no free places left. Freeing a place takes a minute. Below, step by step: how the limit works, where to see the device list in the bot and in the web-cabinet, how to remove a device and what happens after removal.</p>
+
+<h2 id="limit">1. How the device limit works</h2>
+
+<p>The subscription is tied to devices by HWID: every device has its own technical identifier. The server remembers it on connection and keeps a place in the limit occupied.</p>
+
+<p>The limit is set by the plan. A subscription for one device lets one device in, for two it lets two. You cannot connect above the limit until one of the devices frees a place.</p>
+
+<p>Any connection takes a place. Reinstalled the app: the old connection may stay in the list and keep holding a place. Bought a new phone: the old device also stays in the list until you remove it. Installed a second app to try it out: that is one more place.</p>
+
+<p>The device list is shared between the bot and the web-cabinet. Removed a device in the bot and it is gone in the cabinet too.</p>
+
+<h2 id="bot">2. How to remove a device in the @rmnp_bot bot</h2>
+
+<ol>
+<li>Open <a href="https://t.me/rmnp_bot" target="_blank" rel="noopener">@rmnp_bot</a> and your subscription.</li>
+<li>Tap «Devices». You will see «Your devices (1/1)» and a list below it: every connected device with its connection date.</li>
+</ol>
+
+<div class="figure shot"><img src="assets/device-list-bot.jpg" width="840" height="676" alt="Device list in the bot" loading="lazy"><div class="cap">Device list in the bot</div></div>
+
+<ol start="3">
+<li>Tap the device. A card opens: model, system, app and connection date.</li>
+</ol>
+
+<div class="figure shot"><img src="assets/device-card-bot.jpg" width="840" height="563" alt="Device card in the bot" loading="lazy"><div class="cap">Device card in the bot</div></div>
+
+<ol start="4">
+<li>Tap «Delete». The place is freed at once.</li>
+</ol>
+
+<div class="note">The device list has two more buttons. «Delete all devices» frees all places at once. «Reissue the link» makes a new subscription link.</div>
+
+<h2 id="cabinet">3. How to remove a device in the web-cabinet</h2>
+
+<ol>
+<li>Open <a href="https://cab.datapath.cc" target="_blank" rel="noopener">cab.datapath.cc</a> and sign in to the cabinet.</li>
+<li>On the home page find the «My devices» block. It shows how many places are taken: for example, «1 of 1».</li>
+</ol>
+
+<div class="figure shot"><img src="assets/device-list-cabinet.jpg" width="840" height="687" alt="The «My devices» block in the web-cabinet" loading="lazy"><div class="cap">The «My devices» block in the cabinet</div></div>
+
+<ol start="3">
+<li>Tap the device. A card opens with model, system, app and connection date.</li>
+</ol>
+
+<div class="figure shot"><img src="assets/device-card-cabinet.jpg" width="840" height="981" alt="Device card in the web-cabinet" loading="lazy"><div class="cap">Device card in the cabinet</div></div>
+
+<ol start="4">
+<li>Tap «Delete». The «Save» button saves the changes in the card, for example a new device name.</li>
+</ol>
+
+<h2 id="posle">4. What happens after removal</h2>
+
+<p>The place in the limit is freed at once. Another device can take it.</p>
+
+<p>The device disappears from the list, but the app stays on the phone. Only the connection is turned off.</p>
+
+<p>To bring the device back, connect it again using the subscription link: in the bot the «Connect» button, in the web-cabinet the subscription link.</p>
+
+<p>The term and the payment do not change. Removing a device affects neither the subscription nor the other devices in it.</p>
+
+<h2 id="kogda">5. When to remove a device</h2>
+
+<ul>
+<li>You sold or gave the phone away: the old connection is no longer needed.</li>
+<li>You reinstalled the app: the old connection stayed in the list.</li>
+<li>You installed a second app to try it out and want the place back.</li>
+<li>You bought a new phone and are moving the connection.</li>
+</ul>
+
+<h2 id="pomnit">6. What to keep in mind</h2>
+
+<div class="callout warn"><span class="ct">Two things that are easy to regret</span>
+<p>Do not remove the device you are connecting from right now unless you are ready to paste the subscription link again. After removal it will disconnect, and the only way back is to connect it again.</p>
+<p>Do not reissue the link without need. After reissuing, the old devices drop off and will have to be connected again.</p>
+</div>
+
+<h2 id="faq">7. Frequently asked questions</h2>
+
+<h3>Will the subscription disappear after I remove a device?</h3>
+<p>No. The subscription and its term stay in place; only a place in the limit is freed.</p>
+
+<h3>How many devices can I connect?</h3>
+<p>As many as you paid for in the plan. If places are short, the number of devices can be raised in the bot or in the web-cabinet.</p>
+
+<h3>What does «Delete all devices» do?</h3>
+<p>It frees all places at once. After that every device has to be connected again using the subscription link.</p>
+
+<h3>I removed a device by mistake. What should I do?</h3>
+<p>Connect it again using the subscription link. The place is already free, so the connection goes through as usual.</p>
+
+<h3>Is removal in the bot the same as in the cabinet?</h3>
+<p>Yes. The device list is shared, so a removal in one place shows up in the other.</p>
+
+<h3>What if something does not work?</h3>
+<p>Write to support: <a href="https://t.me/vnshop_support_bot" target="_blank" rel="noopener">@vnshop_support_bot</a>. Name the device and the app, and attach a screenshot of the device list if you can.</p>
+
+<div class="note">Checked on December 25, 2026. Button and section names come from the current screens of the @rmnp_bot bot and the cab.datapath.cc web-cabinet.</div>
+
+<div class="buy"><span class="bt">VPN-Shop subscription</span>
+<p>If you are short of places in the limit, the number of devices can be raised in the bot or in the web-cabinet.</p>
+<p>One-day trial — free, for new users only.</p>
+<a class="btn" href="https://t.me/rmnp_bot?start=buy" target="_blank" rel="noopener">Choose a plan in Telegram</a>
+<p class="alt">Plans, payment methods and step-by-step connection — <a href="article-vpn-shop.html#stoimost">in the guide</a>.</p>
+</div>
+
+<h2 id="read-also">Read also</h2>
+<p><a href="article-multi-device.html">How to add a subscription to a second device</a> and <a href="article-vpn-shop.html">how to connect a subscription and pay</a>.</p>
+
+</article></main>
+<footer>© 2026 VPN-Shop · Technology, security, honest solutions · <a href="privacy.html">Privacy Policy</a></footer>
+</body></html>
